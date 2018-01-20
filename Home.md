@@ -1,6 +1,6 @@
 # Main Concepts
-* [Grid]()
-* [Wire]()
-* [Gates]()
-* [IO]()
-* [Chips]()
+* [Grid](Grid)
+* [Wire](Wire
+* [Gates](Gates)
+* [IO](IO)
+* [Chips](Chips)
