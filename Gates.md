@@ -6,8 +6,8 @@ Each gate takes up a number of cells depending on its size, and will have some n
 
 ### Implementation
 
-## Buffer
-Size: **1×1**
+#### Buffer
+Size: **1×1**<br>
 Truth Table:
 
 A | Buffer
@@ -15,8 +15,8 @@ A | Buffer
 0 | 0
 1 | 1
 
-## NOT
-Size: **1×1**
+#### NOT
+Size: **1×1**<br>
 Truth Table:
 
 A | NOT
@@ -24,8 +24,8 @@ A | NOT
 0 | 1
 1 | 0
 
-## OR
-Size: **3×3**
+#### OR
+Size: **3×3**<br>
 Truth Table:
 
 A | B | NOT
@@ -35,8 +35,19 @@ A | B | NOT
 0 | 1 | 1
 1 | 1 | 1
 
-## AND
-Size: **3×3**
+#### NOR
+Size: **3×3**<br>
+Truth Table:
+
+A | B | NOT
+--- | --- | ---
+0 | 0 | 1
+1 | 0 | 0
+0 | 1 | 0
+1 | 1 | 0
+
+#### AND
+Size: **3×3**<br>
 Truth Table:
 
 A | B | NOT
@@ -45,3 +56,14 @@ A | B | NOT
 1 | 0 | 0
 0 | 1 | 0
 1 | 1 | 1
+
+#### NAND
+Size: **3×3**<br>
+Truth Table:
+
+A | B | NOT
+--- | --- | ---
+0 | 0 | 1
+1 | 0 | 1
+0 | 1 | 1
+1 | 1 | 0
