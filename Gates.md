@@ -1,7 +1,7 @@
 # Gates
 ## Buffer
 **1×1**
-
+#### Truth Table
 | A   | Buffer |
 | --- | ------ |
 | 0   | 0      |
